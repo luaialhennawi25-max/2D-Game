@@ -1,0 +1,8 @@
+.codex/
+*.class
+bin/
+out/
+build/
+.idea/
+.vscode/
+.DS_Store
